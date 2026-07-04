@@ -1,0 +1,35 @@
+# ── Secrets y entornos ────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── MCP configs con credenciales (los ejemplos sin credenciales sí se suben) ──
+# Comenta esta línea si quieres versionar .vscode/mcp.json sin credenciales
+# .vscode/mcp.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# ── Testing y cobertura ───────────────────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── Mypy ──────────────────────────────────────────────────────────────────────
+.mypy_cache/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+*.log

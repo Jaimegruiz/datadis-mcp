@@ -1,0 +1,40 @@
+{
+  "_comment": "Fichero de referencia con configuraciones MCP para cada cliente.",
+
+  "_vs_code": {
+    "_info": "Ya configurado en .vscode/mcp.json. VS Code lo detecta automaticamente.",
+    "_path": ".vscode/mcp.json"
+  },
+
+  "_claude_desktop": {
+    "_info": "Copia el bloque 'mcpServers' al fichero %APPDATA%\\Claude\\claude_desktop_config.json",
+    "mcpServers": {
+      "datadis": {
+        "command": "python",
+        "args": ["C:\\path\\to\\datadis-mcp\\server.py"],
+        "env": {
+          "DATADIS_USERNAME": "40000000A",
+          "DATADIS_PASSWORD": "TU_PASSWORD",
+          "HTTP_SSL_VERIFY": "false",
+          "LOG_LEVEL": "WARNING"
+        }
+      }
+    }
+  },
+
+  "_cursor": {
+    "_info": "Copia el bloque 'mcpServers' al fichero %USERPROFILE%\\.cursor\\mcp.json",
+    "mcpServers": {
+      "datadis": {
+        "command": "python",
+        "args": ["C:\\path\\to\\datadis-mcp\\server.py"],
+        "env": {
+          "DATADIS_USERNAME": "40000000A",
+          "DATADIS_PASSWORD": "TU_PASSWORD",
+          "HTTP_SSL_VERIFY": "false",
+          "LOG_LEVEL": "WARNING"
+        }
+      }
+    }
+  }
+}

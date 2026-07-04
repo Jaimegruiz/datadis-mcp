@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "datadis": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/server.py"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
